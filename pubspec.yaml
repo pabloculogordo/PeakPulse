@@ -1,0 +1,48 @@
+name: peakpulse
+description: "PeakPulse - Plataforma Digital de Gimnasio con RA/RV"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  
+  # Supabase Auth
+  supabase_flutter: ^2.8.0
+  
+  # Stripe Payments
+  flutter_stripe: ^11.3.0
+  flutter_stripe_web: ^6.1.0
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Navigation
+  go_router: ^14.6.2
+  
+  # Charts
+  fl_chart: ^0.69.2
+  
+  # Utils
+  url_launcher: ^6.3.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/

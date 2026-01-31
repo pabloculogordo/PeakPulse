@@ -1,0 +1,27 @@
+// Stripe Configuration - Example Template
+class StripeConfig {
+  static const String publishableKey = 'YOUR_STRIPE_PUBLISHABLE_KEY';
+  static const String secretKey = 'YOUR_STRIPE_SECRET_KEY';
+  
+  // Plans
+  static const Map<String, Map<String, dynamic>> plans = {
+    'basic': {
+      'name': 'Plan Básico',
+      'price': 19.99,
+      'priceId': 'price_basic',
+      'features': ['Acceso al gimnasio', 'App móvil', 'Seguimiento básico'],
+    },
+    'pro': {
+      'name': 'Plan Pro',
+      'price': 39.99,
+      'priceId': 'price_pro',
+      'features': ['Todo lo del Plan Básico', 'Sesiones online ilimitadas', 'Plan personalizado', 'Soporte prioritario'],
+    },
+    'elite': {
+      'name': 'Plan Elite',
+      'price': 79.99,
+      'priceId': 'price_elite',
+      'features': ['Todo lo del Plan Pro', 'Experiencia RA/RV', 'Entrenador personal virtual', 'Análisis avanzado con IA'],
+    },
+  };
+}
